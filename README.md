@@ -1,6 +1,6 @@
 # Shorts Factory
 
-[![Lint](https://github.com/<your-username>/shorts-factory/actions/workflows/lint.yml/badge.svg)](https://github.com/<your-username>/shorts-factory/actions/workflows/lint.yml)
+[![Lint](https://github.com/prasannabiswas-iitb/shorts-factory/actions/workflows/lint.yml/badge.svg)](https://github.com/prasannabiswas-iitb/shorts-factory/actions/workflows/lint.yml)
 
 An end-to-end Python pipeline for automating vertical short-form science and history videos (YouTube Shorts / Instagram Reels) by orchestrating text, search-grounding, speech, image, and video generation APIs alongside programmatic video assembly.
 
