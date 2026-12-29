@@ -1,0 +1,43 @@
+name: Lint
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install Ruff
+        run: pip install ruff
+
+      - name: Lint Python files
+        run: ruff check .
+
+      - name: Bytecode compile check
+        run: python -m py_compile *.py
+
+      - name: Validate JSON scripts
+        run: |
+          python - <<'EOF'
+          import glob
+          import json
+          import sys
+
+          paths = sorted(glob.glob("data/scripts/*.json"))
+          if not paths:
+              print("No JSON scripts found under data/scripts/")
+              sys.exit(0)
+
+          for path in paths:
+              with open(path, encoding="utf-8") as f:
+                  json.load(f)
+              print(f"Valid JSON: {path}")
+          EOF

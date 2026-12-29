@@ -1,0 +1,87 @@
+{
+  "day": 1,
+  "title": "Why Nothing Escapes a Black Hole",
+  "hook_format": "Impossible Paradox",
+  "scenes": [
+    {
+      "scene_id": 1,
+      "narration": "Throw a ball straight up and gravity pulls it back. Throw it fast enough, and it escapes space—unless a black hole grabs it.",
+      "image_prompt": "Cinematic deep-space 3D render of a dark spherical black hole surrounded by a glowing golden accretion disk and a faint light beam curving helplessly inward, 9:16 vertical",
+      "motion_prompt": "Slow dramatic push-in toward the glowing photon ring around the dark shadow"
+    },
+    {
+      "scene_id": 2,
+      "narration": "A black hole isn't a giant vacuum cleaner sucking up the whole cosmos from miles away.",
+      "image_prompt": "Wide space scene showing planets orbiting safely along wide paths while a compact dark black hole sits quietly at the center, subtle gravity grid lines",
+      "motion_prompt": "Smooth orbital pull-back showing distant orbits staying undisturbed"
+    },
+    {
+      "scene_id": 3,
+      "narration": "It happens when a massive star dies and crushes too much mass into a tiny point.",
+      "image_prompt": "Superheated blue-white star core imploding violently inward with glowing shockwaves collapsing toward a pinpoint center, high-contrast astrophysics",
+      "motion_prompt": "Fast inward collapse zoom into the glowing core"
+    },
+    {
+      "scene_id": 4,
+      "narration": "Gravity bends space like a steep funnel. Past the event horizon, the escape speed beats light itself.",
+      "image_prompt": "Clean 3D physics funnel visualization showing spacetime curving steeply into a dark abyss with a glowing dashed boundary line marking the event horizon",
+      "motion_prompt": "Smooth downward tilt tracing the curving gravity well"
+    },
+    {
+      "scene_id": 5,
+      "narration": "Because nothing travels faster than light, even light gets trapped inside that boundary.",
+      "image_prompt": "Macro 3D visualization of bright golden light rays bending sharply around a pitch-black sphere and spiraling inside without returning",
+      "motion_prompt": "Slow-motion tracking shot following trapped light rays curving inward"
+    },
+    {
+      "scene_id": 6,
+      "narration": "Near the edge, gravity also stretches time—a distant clock would look frozen to an outside observer.",
+      "image_prompt": "Surreal cosmic shot of a glowing mechanical pocket watch hovering near a black hole's edge, its hands slowing and stretching in golden light",
+      "motion_prompt": "Gentle slow-motion drift as the glowing clock ticks more slowly"
+    },
+    {
+      "scene_id": 7,
+      "narration": "Meanwhile, swirling gas heats to millions of degrees, blasting out twin jets across galaxies.",
+      "image_prompt": "Dramatic astrophysical render of a supermassive black hole firing twin collimated plasma jets outward across a spiral galaxy",
+      "motion_prompt": "Slow sweeping pan along the blazing twin jets"
+    },
+    {
+      "scene_id": 8,
+      "narration": "Black holes anchor galaxy centers and recycle star-forming material over cosmic epochs.",
+      "image_prompt": "Majestic wide view of a luminous spiral galaxy glowing softly around a dense bright core under deep starry skies",
+      "motion_prompt": "Slow majestic pull-back revealing the full galaxy"
+    },
+    {
+      "scene_id": 9,
+      "narration": "Quantum effects even let them leak tiny Hawking radiation over unimaginably long timescales.",
+      "image_prompt": "Subtle quantum visualization along the dark horizon edge with faint glowing particle pairs separating into soft mist",
+      "motion_prompt": "Gentle macro glide along the shimmering boundary"
+    },
+    {
+      "scene_id": 10,
+      "narration": "The darkest objects in space are also our best labs for testing gravity and time.",
+      "image_prompt": "Crisp cinematic shot of the glowing orange-gold shadow of a black hole framed against deep cosmic dust",
+      "motion_prompt": "Slow steady push-in holding on the glowing ring"
+    }
+  ],
+  "what_we_simplified": "Spacetime curvature, frame-dragging, and quantum evaporation are condensed into intuitive visuals of escape velocity, the event horizon, and galactic feedback.",
+  "hashtags": [
+    "#BlackHoles",
+    "#Cosmos",
+    "#Astronomy",
+    "#SpaceFacts",
+    "#GeneralRelativity",
+    "#ScienceShorts"
+  ],
+  "sources": [
+    {
+      "title": "NASA Science — Black Holes",
+      "url": "https://science.nasa.gov/universe/black-holes/"
+    },
+    {
+      "title": "ESA — Black Holes Overview",
+      "url": "https://www.esa.int/Science_Exploration/Space_Science/Black_holes"
+    }
+  ],
+  "youtube_description": "Why Nothing Escapes a Black Hole\n\nWhat we simplified: Spacetime curvature, frame-dragging, and quantum evaporation are condensed into intuitive visuals of escape velocity, the event horizon, and galactic feedback.\n\nSources:\n• NASA Science — Black Holes — https://science.nasa.gov/universe/black-holes/\n• ESA — Black Holes Overview — https://www.esa.int/Science_Exploration/Space_Science/Black_holes\n\n#BlackHoles #Cosmos #Astronomy #SpaceFacts #GeneralRelativity #ScienceShorts"
+}
