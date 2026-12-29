@@ -5,18 +5,20 @@ import re
 import sys
 import wave
 from pathlib import Path
+
 import numpy as np
-from PIL import Image
-from moviepy import VideoClip
 from google.genai import types
+from moviepy import VideoClip
+from PIL import Image
+
 from config import (
-    client,
+    DATA_DIR,
     IMAGE_MODEL,
-    VIDEO_MODEL,
+    STYLE_PREFIX,
     TTS_MODEL,
     TTS_VOICE,
-    STYLE_PREFIX,
-    DATA_DIR,
+    VIDEO_MODEL,
+    client,
 )
 
 # Selective AI video animation for high-impact beats:
@@ -60,7 +62,7 @@ def get_wav_duration(wav_path: Path, default: float = 6.0) -> float:
             frames = wf.getnframes()
             rate = wf.getframerate()
             return frames / float(rate) if rate else default
-    except Exception:
+    except (OSError, wave.Error):
         return default
 
 
@@ -88,10 +90,10 @@ def make_ken_burns_mp4(
     sw, sh = src.size
     if sw / sh > target_ratio:
         crop_h = sh
-        crop_w = int(round(sh * target_ratio))
+        crop_w = round(sh * target_ratio)
     else:
         crop_w = sw
-        crop_h = int(round(sw / target_ratio))
+        crop_h = round(sw / target_ratio)
     left0 = (sw - crop_w) // 2
     top0 = (sh - crop_h) // 2
 

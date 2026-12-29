@@ -1,7 +1,9 @@
 import sys
-from pydantic import BaseModel
+
 from google.genai import types
-from config import client, TEXT_MODEL, TOPICS_FILE
+from pydantic import BaseModel
+
+from config import TEXT_MODEL, TOPICS_FILE, client
 
 CATEGORIES = [
     "Cosmos & Astronomy (Nebulae, Black Holes, Exoplanets, Gravity)",

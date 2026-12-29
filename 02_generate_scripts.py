@@ -1,9 +1,11 @@
 import json
 import sys
 from pathlib import Path
-from pydantic import BaseModel
+
 from google.genai import types
-from config import client, TEXT_MODEL, DATA_DIR, TOPICS_FILE
+from pydantic import BaseModel
+
+from config import DATA_DIR, TEXT_MODEL, TOPICS_FILE, client
 
 HOOK_FORMATS = [
     {

@@ -2,8 +2,8 @@ import json
 import os
 import re
 import sys
+
 import numpy as np
-from PIL import Image, ImageDraw, ImageFont
 from moviepy import (
     AudioFileClip,
     CompositeVideoClip,
@@ -11,6 +11,8 @@ from moviepy import (
     VideoFileClip,
     concatenate_videoclips,
 )
+from PIL import Image, ImageDraw, ImageFont
+
 from config import DATA_DIR
 
 
@@ -58,9 +60,9 @@ def render_caption_rgba(
 ) -> np.ndarray:
     """Renders word-wrapped RGBA text measured WITH stroke_width so edges cannot clip."""
     if font_size is None:
-        font_size = max(28, int(round(frame_w * 0.048)))  # ~52px at 1080w
+        font_size = max(28, round(frame_w * 0.048))  # ~52px at 1080w
     font = load_caption_font(font_size)
-    stroke_w = max(2, int(round(font_size * stroke_ratio)))
+    stroke_w = max(2, round(font_size * stroke_ratio))
     max_text_w = int(frame_w * max_width_ratio)
     pad = stroke_w * 3 + 18
 
@@ -92,7 +94,7 @@ def render_caption_rgba(
     ):
         font_size -= 2
         font = load_caption_font(font_size)
-        stroke_w = max(2, int(round(font_size * stroke_ratio)))
+        stroke_w = max(2, round(font_size * stroke_ratio))
         pad = stroke_w * 3 + 18
         lines = wrap_lines(font, stroke_w)
 
